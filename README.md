@@ -1,2 +1,2 @@
-[Sponsor Links Page](https://gabrielfcosta.github.io/links/)
+[Sponsor Links Page](https://gabrielfcosta.github.io/Links/)
 
