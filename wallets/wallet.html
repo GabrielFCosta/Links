@@ -6,18 +6,19 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="stylesheet" type="text/css" href="../css/bootstrap-combined.min.css">
 	<link rel="stylesheet" type="text/css" href="../css/estilo.css">
-	<title>Bitcoin Wallet</title> 
+	<title></title> 
 </head>
 <body>
 	<div class="container">
-		<h>Bitcoin (btc)</h>
+		<h1 id="coin-header"></h>
 	</div>
 	<div class="container">
-		<img src="qr_codes/bitcoin.jpeg">
-		<h1>bc1qqtlqgvy3ynudfucaujfrh4yf7nk7m6z2x9ulaj</h1>
+		<img id="coin-code" src="" alt="">
+		<h2 id="code-number"></h2>
 	</div>
 	<div class="container">
 		<input type ="button" value ="Back to menu" class="botao" onmouseup="window.open('../index.html','_self')">
 	</div>
+	<script src="wallet.js"></script>
 </body>
 </html>
