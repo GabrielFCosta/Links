@@ -14,7 +14,7 @@
 	width: fit-content;
 	max-width: 100%;
 	margin: auto;
-	gap: 20px;
+	gap: 10px;
 }
 .botao{
 	background:linear-gradient(to bottom, rgb(85, 160, 200) 0%, rgb(30, 70, 115) 80%);
@@ -50,13 +50,13 @@ h1{
 	color:rgb(80, 160, 200);
 	font-family:'recharge';
 	font-size: 30px;
-	margin-top: 7px;
+	margin-top: 10px;
 }
 h2{
 	color:rgb(140, 160, 180);
 	font-family:'verdana';
 	font-size: 20px;
-	margin-top: 7px;
+	margin-top: 10px;
 	white-space: normal;
 	overflow-wrap: break-word;
 	word-break: break-word;
