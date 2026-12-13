@@ -17,7 +17,7 @@
 		<h2 id="code-number"></h2>
 	</div>
 	<div class="container">
-		<input type = "button" value = "Copy number" class="botao" id="copy-btn">
+		<input type = "button" value = "Copy key" class="botao" id="copy-btn">
 		<input type ="button" value ="Back to menu" class="botao" onmouseup="window.open('../index.html','_self')">
 	</div>
 	<script src="wallet.js"></script>
@@ -33,7 +33,7 @@
 				copyBtn.value = 'Copied';
 				// Volta ao estado original após 2 segundos
 				setTimeout(() => {
-					copyBtn.value = 'Copy number';
+					copyBtn.value = 'Copy key';
 				}, 2000);
 			}).catch(err => {
 				console.error('Erro ao copiar texto: ', err);
