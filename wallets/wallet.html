@@ -17,8 +17,28 @@
 		<h2 id="code-number"></h2>
 	</div>
 	<div class="container">
+		<input type = "button" value = "Copy number" class="botao" id="copy-btn">
 		<input type ="button" value ="Back to menu" class="botao" onmouseup="window.open('../index.html','_self')">
 	</div>
 	<script src="wallet.js"></script>
+	<script>
+		const copyBtn = document.getElementById('copy-btn');
+		const header = document.getElementById('code-number');
+		copyBtn.addEventListener('click', () => {
+			// Pega o texto do cabeçalho
+			const textToCopy = header.innerText;
+			// Copia para a área de transferência
+			navigator.clipboard.writeText(textToCopy).then(() => {
+				// Altera o VALUE do input para "Copied"
+				copyBtn.value = 'Copied';
+				// Volta ao estado original após 2 segundos
+				setTimeout(() => {
+					copyBtn.value = 'Copy number';
+				}, 2000);
+			}).catch(err => {
+				console.error('Erro ao copiar texto: ', err);
+			});
+		});
+	</script>
 </body>
 </html>
