@@ -1,2 +1,1 @@
-[Links Page](https://gabrielfcosta.github.io/Links/)
-
+Custom funding links page for sponsor button.
